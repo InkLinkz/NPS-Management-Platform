@@ -1,7 +1,8 @@
 
   # NPS Management Platform
 
-  This is a code bundle for NPS Management Platform. The original project is available at https://www.figma.com/design/MJ4S5XNhz3BECzbNLDSQdZ/NPS-Management-Platform.
+  Um codigo de gerenciamento de plataforma.
+
 
   ## Running the code
 
